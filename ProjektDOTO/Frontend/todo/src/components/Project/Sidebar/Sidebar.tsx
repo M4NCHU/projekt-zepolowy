@@ -1,9 +1,13 @@
 import { FC } from "react";
 import { CiSettings } from "react-icons/ci";
+import { AiOutlineWarning } from "react-icons/ai";
 import SidebarLink from "./SidebarLink";
+import { BsFlag } from "react-icons/bs";
+import { GoGoal } from "react-icons/go";
 import { MdOutlineTaskAlt } from "react-icons/md";
 import { LuUsers } from "react-icons/lu";
 import { MdOutlineCalendarMonth } from "react-icons/md";
+import { RiPulseLine } from "react-icons/ri";
 import { TbReportAnalytics } from "react-icons/tb";
 import { useSidebar } from "../../../context/SidebarContext";
 import CreateTaskModal from "../../Modals/Task/CreateTaskModal";
@@ -52,11 +56,31 @@ const Sidebar: FC<SidebarProps> = ({ project }) => {
             link={`/project/${project?.idProjekt}/participants`}
             icon={<LuUsers />}
           />
-          {/* <SidebarLink
-            text="Kalendarz"
-            link="/calendar"
+          <SidebarLink
+            text="Harmonogram"
+            link={`/project/${project?.idProjekt}/schedule`}
             icon={<MdOutlineCalendarMonth />}
-          /> */}
+          />
+          <SidebarLink
+            text="Priorytety"
+            link={`/project/${project?.idProjekt}/priorities`}
+            icon={<BsFlag />}
+          />
+          <SidebarLink
+            text="Kamienie milowe"
+            link={`/project/${project?.idProjekt}/milestones`}
+            icon={<GoGoal />}
+          />
+          <SidebarLink
+            text="Aktywnosc"
+            link={`/project/${project?.idProjekt}/activity`}
+            icon={<RiPulseLine />}
+          />
+          <SidebarLink
+            text="Ryzyka"
+            link={`/project/${project?.idProjekt}/risks`}
+            icon={<AiOutlineWarning />}
+          />
           <SidebarLink
             text="Raport"
             link={`/project/${project?.idProjekt}/reports`}

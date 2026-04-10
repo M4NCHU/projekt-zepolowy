@@ -13,7 +13,8 @@ const Landing: FC<LandingProps> = ({}) => {
           </h1>
           <p className="mb-4 text-base lg:text-lg">
             to intuicyjne narzędzie do zarządzania zadaniami, które pomoże Ci
-            utrzymać porządek w pracy i życiu osobistym. Dzięki To-Do możesz:
+            utrzymać porządek w pracy i życiu osobistym. Dzięki To-Do
+            możesz:test
           </p>
 
           <ul className="mb-6 lg:text-lg">

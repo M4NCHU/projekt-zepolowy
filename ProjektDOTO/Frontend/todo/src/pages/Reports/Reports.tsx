@@ -60,7 +60,7 @@ const Reports: FC<ReportsProps> = () => {
           <div className="w-full grow md:w-full flex flex-col px-4 gap-2">
             <div className="mb-4 flex flex-row items-center justify-between">
               <div className="flex flex-row items-center gap-2">
-                <h2 className="font-semibold text-2xl">Lista raportów</h2>
+                <h2 className="font-semibold text-2xl">Lista raportóww</h2>
                 <CreateUserModal />
               </div>
               <div className="flex flex-row items-center gap-2">

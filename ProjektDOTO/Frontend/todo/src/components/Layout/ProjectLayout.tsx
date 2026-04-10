@@ -19,7 +19,7 @@ const ProjectLayout: FC<ProjectLayoutProps> = ({ children }) => {
     })
       .then((response) => setProject(response.data))
       .catch((error) => console.error("Error fetching projects:", error));
-  }, []);
+  }, [id]);
 
   return (
     <div className="container px-2 py-6 flex gap-6 flex-row w-screen relative">
